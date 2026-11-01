@@ -155,12 +155,14 @@ The [1769 Seed Archive](/1769-garden/), with its rare and endangered Tairāwhiti
 - 2022: <a href="/assets/documents/Final_report_Wilmshurst_PakowhaiWetlandQEII_2022.pdf" download>Pre-human vegetation of the Pakowhai Wetland QEII National Trust covenant</a> - Wilmshurst, Janet
 - 2023: <a href="/assets/documents/12925-Ecological-assessment-of-Waimanu-Forest.pdf" download>Ecological Survey And Assessment Of Waimanu Forest, Gisborne</a> - For Aratu Forests Limited
 - 2024: <a href="/assets/documents/P0648%20-%20GisborneDC_River_Dredging%20Report_v0.3_DEC%202024.pdf" download>River sedimentation management - Review, Scoping and Recommendations</a> - Cussioli M., Berthot A., Carle E.
+- 2025: <a href="/assets/documents/TairawhitiWaterQualityExpertPanelReport2025.pdf" download>Tairāwhiti Water Quality and Ecosystem Health Expert Panel Report</a> - O. Ausseil, M. Heath, J. Clapcott, A. Madarasz-Smith, R. Muirhead, P. Murphy, A. Neverman and N. Norton, prepared for Gisborne District Council
 
 ### Other Resources
 - <a href="/assets/documents/Reference-material-for-Transition-Advisory-Group.pdf" download>Bibliography: Mike Marden</a>
 - <a href="/assets/documents/JobsForNatureProgrammesTairawhiti.pdf" download>Jobs For Nature Programmes Tairāwhiti</a>
 - [Waimatā Catchment Restoration Project on Facebook](https://www.facebook.com/Waimata-Catchment-Restoration-Project-112407203838612/)
 - <a href="/assets/documents/te-tairawhiti-qualitative-report-fa-online-spread-june-2024-1.pdf" download>Te Tairāwhiti Qualitative Report</a>
+- <a href="/assets/documents/WaimataCatchmentProjectCommunityMeeting13July2021.pdf" download>Waimatā Catchment Project - Community Meeting, 13 July 2021</a> (Notes from small group discussions on outcomes and priority actions)
 
 ### Funding Applications
 - <a href="/assets/documents/20-UOA-260_Salmond_LTRS.pdf" download>Marsden Fund Full Research Proposal: Let the River Speak</a>
