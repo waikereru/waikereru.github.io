@@ -100,6 +100,19 @@ The [1769 Seed Archive](/1769-garden/), with its rare and endangered Tairāwhiti
 - 2025: <a href="/assets/documents/20250725_Waimata_NBS_Toolbox_Report_Final.pdf" download>Waimatā Nature Based Solutions Toolbox Summary Report</a> - Tonkin & Taylor Ltd
 - 2025: <a href="/assets/documents/EstuaryFineScaleMonitoring2025Tairawhiti.pdf" download>Ecological Monitoring of three Tairāwhiti estuaries: Kaitawa Estuary, Tūranganui Estuary and Te Wherowhero Lagoon</a> - Isabella Clere (Gisborne District Council)
 
+### Tūranganui Waitangi Tribunal reports {#waitangi-tribunal-reports}
+- 2001: <a href="/assets/documents/Wai814_A033_Turanganui_Overview_Map_Book.pdf" download>Tūranganui a Kiwa Historical Overview Maps, Part 1 (Wai 814, #A33)</a> - Moka Apiti and Moira Jackson (Crown Forestry Rental Trust)
+- 2001: <a href="/assets/documents/Wai814_A041_Turanganui_Overview_Map_Book_2.pdf" download>Tūranganui a Kiwa Historical Overview Maps, Part 2 (Wai 814, #A41)</a> - Moka Apiti (Crown Forestry Rental Trust)
+- 2002: <a href="/assets/documents/Cecilia_Edwards_Turanganui.pdf" download>Tūranganui a Kiwa 1840–1865 (Issue 2, Wai 814, #F10)</a> - Cecilia Edwards
+- 2002: <a href="/assets/documents/Edwards_Cecilia_PB_Commission_Wai814_G006.pdf" download>Poverty Bay Commission: Title Investigation (Issue 9, Wai 814, #G6)</a> - Cecilia Edwards
+- 2004: <a href="/assets/documents/Turanga_Tangata_Vol_1_Wai814.pdf" download>Turanga Tangata Turanga Whenua: The Report on the Turanganui a Kiwa Claims — Volume I (Wai 814)</a> - Waitangi Tribunal
+- 2004: <a href="/assets/documents/Turanga_Tangata_Vol_2_Wai814.pdf" download>Turanga Tangata Turanga Whenua: The Report on the Turanganui a Kiwa Claims — Volume II (Wai 814)</a> - Waitangi Tribunal
+- 2008: <a href="/assets/documents/Paula_Berghan_East_Coast_Block_Narratives_Wai3555_A032.pdf" download>East Coast Block Research Narratives 1865–2000 (Wai 3555, #A32)</a> - Paula Berghan (Crown Forestry Rental Trust)
+- 2017: <a href="/assets/documents/Waitangi_Tribunal_Gisborne_Bibliography_Part_3.pdf" download>Waitangi Tribunal Bibliography 1975–2016, Part 3: Bibliography of Research Reports by Region</a> - Waitangi Tribunal
+
+### Primary Sources on life in the Waimatā valley {#primary-sources}
+*Documents coming soon.*
+
 ### Mud Volcanoes
 - 1908: Mud and Gas Blow-out at Waimata, Gisborne - Ackroyd, W.E, New Zealand Mines Records, 12, 64-65.
 - 1908: The eruption of the Waimata mud spring - Adams, J. H, New Zealand Mines Records, 12, 97-101.
