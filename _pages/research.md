@@ -80,6 +80,7 @@ The [1769 Seed Archive](/1769-garden/), with its rare and endangered Tairāwhiti
 - 2024: <a href="/assets/documents/2024-ProblematisingTheAnthropocene.pdf" download>Problematising the Anthropocene: Geographic perspectives upon the riverscapes of Waimatā Catchment, Aotearoa New Zealand</a> - Megan Thomas, Billie Lythberg, Dan Hikuroa, Gary Brierley
 - 2025: <a href="/assets/documents/ListeningToRivers2025.pdf" download>Listening to Rivers: Sharing river stories from Aotearoa New Zealand in a European context</a> - Anne Salmond, Billie Lythberg, Dan Hikuroa and Gary Brierley
 - 2025: <a href="/assets/documents/Anne%20Salmond%20extract%20Case%20Studies.pdf" download>Case Studies: A Story of Plant Travel</a> - Salmond, Anne, A Second Paradise, in eds. Felicity Smith and Mark Jones (Palmerston North, Massey University Press), 270-296.
+- 2026: <a href="/assets/images/maps/A0%20Waimata%20poster.jpg" download>Geology of the Waimatā Catchment and surrounds, Tairāwhiti/Gisborne</a> - Colin Mazengarb (Full-res A0 JPEG, 51 MB; <a href="/assets/images/maps/A0%20Waimata%20poster%20Quarter%20Res.jpg" download>quarter-res version, 6.3 MB</a>)
 
 #### LTRS Theses
 - 2021: <a href="/assets/documents/Harvey-2021-thesis.pdf" download>Integrating Process-Based Assessments of River Sensitivity through River Styles and Semi-Quantitative Sediment Connectivity Modelling to Inform Land Use Management in the Waimatā Catchment, Gisborne, New Zealand</a> - Harvey, Khendra Claire
