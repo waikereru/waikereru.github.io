@@ -46,6 +46,7 @@ The [1769 Seed Archive](/1769-garden/), with its rare and endangered Tairāwhiti
 - 2025: <a href="/assets/documents/Waikereru%20Plots.pdf" download>Waikereru growth rate plots</a>
 - 2025: <a href="/assets/documents/Waikereru%20Data.pdf" download>Waikereru growth rate data for indigenous species</a>
 - 2025: <a href="/assets/documents/1769-final-tairawhiti-species-banks-and-solander.pdf" download>Banks & Solander Botanical Collections Tai Rawhiti</a> - Cameron, Ewen
+- 2026: <a href="/assets/documents/Progress_Report_Seed_Islands_2026.pdf" download>Waikereru Seed Island Progress Report (October 2026)</a> - Ecoworks New Zealand
 
 ### Te Awaroa
 
