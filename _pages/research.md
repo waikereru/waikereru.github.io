@@ -112,7 +112,14 @@ The [1769 Seed Archive](/1769-garden/), with its rare and endangered Tairāwhiti
 - 2017: <a href="/assets/documents/Waitangi_Tribunal_Gisborne_Bibliography_Part_3.pdf" download>Waitangi Tribunal Bibliography 1975–2016, Part 3: Bibliography of Research Reports by Region</a> - Waitangi Tribunal
 
 ### Primary Sources on life in the Waimatā valley {#primary-sources}
-*Documents coming soon.*
+- 1928: <a href="/assets/documents/Kenway_1928_Pioneering_in_Poverty_Bay.pdf" download>Pioneering in Poverty Bay (N.Z.)</a> - Philip T. Kenway
+- 1932: <a href="/assets/documents/Williams_1932_East_Coast_Historical_Records.pdf" download>East Coast (N.Z.) Historical Records</a> - Bishop W. L. Williams
+- 1947: <a href="/assets/documents/Kenway_1947_Quondam_Quaker.pdf" download>Quondam Quaker in Birmingham, New Zealand and Surrey</a> - Philip T. Kenway
+- 1962: <a href="/assets/documents/Murton_1962_Settlement_in_Poverty_Bay_1868-1889.pdf" download>Settlement in Poverty Bay, 1868 to 1889: A Study in Historical Geography</a> (M.A. Thesis, University of Canterbury) - B. J. Murton
+- c. 1986: <a href="/assets/documents/Watson_Memories_of_Waimata_Valley.pdf" download>Memories of Waimatā Valley</a> - compiled by Julie Watson (Waimata Valley Residents' Association)
+- 1997: <a href="/assets/documents/Tombleson_1997_Waimata_Valley_The_Land_Its_People.pdf" download>Waimatā Valley... The Land, Its People</a> - John Tombleson
+- 2002: <a href="/assets/documents/Tombleson_2002_Whataupoko_The_Land_Its_People.pdf" download>Whataupoko... The Land, Its People</a> - John Tombleson
+- 2005: <a href="/assets/documents/Tombleson_2005_Opou_and_Beyond.pdf" download>Opou & Beyond: The Land, Its People</a> - John Tombleson
 
 ### Mud Volcanoes
 - 1908: Mud and Gas Blow-out at Waimata, Gisborne - Ackroyd, W.E, New Zealand Mines Records, 12, 64-65.
