@@ -120,6 +120,7 @@ The [1769 Seed Archive](/1769-garden/), with its rare and endangered Tairāwhiti
 - 1997: <a href="/assets/documents/Tombleson_1997_Waimata_Valley_The_Land_Its_People.pdf" download>Waimatā Valley... The Land, Its People</a> - John Tombleson
 - 2002: <a href="/assets/documents/Tombleson_2002_Whataupoko_The_Land_Its_People.pdf" download>Whataupoko... The Land, Its People</a> - John Tombleson
 - 2005: <a href="/assets/documents/Tombleson_2005_Opou_and_Beyond.pdf" download>Opou & Beyond: The Land, Its People</a> - John Tombleson
+- 2026: <a href="/assets/documents/Gibson_2026_Te_Awa_o_Waimata_Historical_Report.pdf" download>Te Awa o Waimatā Historical Report</a> - Arapeta Gibson
 
 ### Mud Volcanoes
 - 1908: Mud and Gas Blow-out at Waimata, Gisborne - Ackroyd, W.E, New Zealand Mines Records, 12, 64-65.
