@@ -136,9 +136,13 @@ The [1769 Seed Archive](/1769-garden/), with its rare and endangered Tairāwhiti
 - 2023: <a href="/assets/documents/Assessment-of-LWD-Waikanae-Tolaga-and-Tikapa-v2_sm.pdf" download>Assessment of Large Woody Debris</a> - Dr. M. P. Cave
 - 2023: <a href="/assets/documents/Rapid-assessment-of-land-damage-Cyclone-Gabrielle-Manaaki-Whenua-Landcare-Research-report.pdf" download>Rapid assessment of land damage – Cyclone Gabrielle</a> - Manaaki Whenua - Landcare Research
 - 2023: <a href="/assets/documents/Land%20Inquiry%20Submission%20Waimata%20Catchment%20Group.pdf" download>Land Inquiry Cyclone Gabrielle Submission</a> - Waimatā Catchment Group
+- 2023: <a href="/assets/documents/Outrage_to_Optimism_Ministerial_Inquiry_2023.pdf" download>Outrage to Optimism: Report of the Ministerial Inquiry into land uses associated with the mobilisation of woody debris (including forestry slash) and sediment in Tairāwhiti/Gisborne District and Wairoa District</a> - Ministerial Inquiry into Land Uses in Tairāwhiti and Wairoa
 - 2024: [Extreme Weather Events Impact on Health & Wellbeing in Tairāwhiti & Hawkes Bay](https://teweu.nz/extreme-weather-events-impact-on-health-wellbeing-in-tairawhiti/) - Te Weu Tairāwhiti
 - 2024: <a href="/assets/documents/Cyclone_Gabrielle_Integrated_ecological_assessment_Full_report_5March2025_Compressed.pdf" download>Ecological impacts of Cyclone Gabrielle</a> - Manaaki Whenua – Landcare Research
+- 2024: <a href="/assets/documents/AEBR_326_Cyclone_Impacts_On_Fisheries_2024.pdf" download>Cyclone impacts on fisheries (New Zealand Aquatic Environment and Biodiversity Report No. 326)</a> - Daniel Leduc et al. (NIWA / Fisheries New Zealand)
+- 2024: <a href="/assets/documents/Phillips_2024_Landsliding_in_Plantation_Forests.pdf" download>Exploring the post-harvest 'window of vulnerability' to landslides in New Zealand steepland plantation forests</a> - Chris Phillips, Harley Betts, Hugh G. Smith & Anatolii Tsyplenkov
 - 2025: <a href="/assets/documents/2025%20Landslides%20Cyclone%20Gabrielle.pdf" download>What controlled the occurrence of more than 116,000 human‑mapped landslides triggered by Cyclone Gabrielle, New Zealand?</a> - Massey, C. et al.
+- 2026: <a href="/assets/documents/Dreyer_2026_Landslide_Susceptibility_Climate_Change.pdf" download>Increasing landslide susceptibility and intensity under climate change for Aotearoa New Zealand</a> - Livio Dreyer, Thomas R. Robinson, Marwan Katurji, Kerry Leith & James H. Williams
 
 ### Ecological Restoration
 - 1994: <a href="/assets/documents/Watson%20et%20al%201997_Kanuka%20Radiata%20slope%20stability%20book%20chapter.pdf" download>Vegetation and slopes - stabilisation, protection and ecology</a> - Watson, Alex et al.
